@@ -1,0 +1,27 @@
+{
+  "name": "slidev-agent-browser",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.28.5",
+  "scripts": {
+    "dev": "slidev --port 3030",
+    "build": "slidev build",
+    "export": "npm run export:pdf",
+    "export:pdf": "slidev export --format pdf --no-with-clicks --per-slide --wait 5200 --timeout 120000 --output exports/让Agent接管浏览器.pdf",
+    "export:pptx": "slidev export --format pptx --no-with-clicks --per-slide --wait 5200 --timeout 120000 --output exports/让Agent接管浏览器.pptx",
+    "export:pptx:steps": "slidev export --format pptx --with-clicks --per-slide --wait 5200 --timeout 120000 --output exports/让Agent接管浏览器-分步版.pptx",
+    "export:png": "slidev export --format png --no-with-clicks --per-slide --wait 5200 --scale 1.5 --output exports/png",
+    "export:html": "slidev export --format html --output exports/让Agent接管浏览器-交互版.html"
+  },
+  "dependencies": {
+    "@fontsource-variable/jetbrains-mono": "^6.0.0",
+    "@fontsource-variable/space-grotesk": "^6.0.0",
+    "@slidev/cli": "^53.5.2",
+    "@slidev/theme-default": "^0.25.0",
+    "vue": "^3.5.48"
+  },
+  "devDependencies": {
+    "playwright-chromium": "^1.66.1"
+  }
+}

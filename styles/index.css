@@ -1,0 +1,84 @@
+@import '@fontsource-variable/space-grotesk/index.css';
+@import '@fontsource-variable/jetbrains-mono/index.css';
+
+@font-face {
+  font-family: 'Noto Sans SC Deck';
+  src: url('/fonts/NotoSansSC-VF.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --ink: #050807;
+  --ink-raised: #0a110e;
+  --paper: #f0f6ec;
+  --paper-soft: #d4e0d5;
+  --muted: #8a9e90;
+  --dim: #5e7366;
+  --lime: #cbff3d;
+  --lime-soft: #e8ffad;
+  --cyan: #59e5ff;
+  --coral: #ff8b68;
+  --line: rgba(226, 246, 211, 0.12);
+  --font-body: 'Noto Sans SC Deck', 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
+  --font-display: 'Space Grotesk Variable', 'Noto Sans SC Deck', sans-serif;
+  --font-mono: 'JetBrains Mono Variable', 'Cascadia Mono', Consolas, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  background: var(--ink);
+}
+
+.slidev-layout {
+  padding: 0 !important;
+  overflow: hidden;
+  background: var(--ink) !important;
+  color: var(--paper);
+  font-family: var(--font-body);
+}
+
+.slidev-page {
+  background: var(--ink);
+}
+
+::selection {
+  background: var(--lime);
+  color: var(--ink);
+}
+
+.scene {
+  position: relative;
+  width: 1280px;
+  height: 720px;
+  overflow: hidden;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--font-body);
+}
+
+.hl-lime {
+  color: var(--lime);
+}
+
+.hl-cyan {
+  color: var(--cyan);
+}
+
+.hl-coral {
+  color: var(--coral);
+}
+
+.hl-gradient {
+  color: transparent;
+  background: linear-gradient(110deg, #f1ffd5 0%, #d6ff53 28%, #9eff9e 58%, #50e4ff 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
